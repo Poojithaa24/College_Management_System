@@ -57,5 +57,5 @@ A web-based application built to streamline and digitize college administrative 
 **Poojitha**
 [GitHub](https://github.com/Poojithaa24)
 
-```
+
 
