@@ -52,15 +52,10 @@ A web-based application built to streamline and digitize college administrative 
 
 ---
 
-## 📝 License
-
-This project is open-source and available under the [MIT License](LICENSE).
-
----
-
 ## 🙋‍♀️ Author
 
 **Poojitha**
 [GitHub](https://github.com/Poojithaa24)
 
 ```
+
